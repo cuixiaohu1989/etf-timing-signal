@@ -1,17 +1,14 @@
 {
-  "last_attempt_at": "2026-12-02 00:00:05",
+  "last_attempt_at": "2026-12-02 12:57:19",
   "strict_mode": true,
   "data_quality": "dual_source",
-  "updated_dates": [
-    "2026-12-01"
-  ],
+  "updated_dates": [],
   "errors": [],
   "calendar_source": "sina_quotes_service+tencent_kline",
   "calendar_errors": [],
   "cutoff_ok": false,
-  "market_state": "holiday",
+  "market_state": "open",
   "recent_trade_days": [
-    "2026-11-16",
     "2026-11-17",
     "2026-11-18",
     "2026-11-19",
@@ -22,13 +19,13 @@
     "2026-11-26",
     "2026-11-27",
     "2026-11-30",
-    "2026-12-01"
+    "2026-12-01",
+    "2026-12-02"
   ],
-  "local_last_before": "2026-11-30",
-  "pending_dates": [
-    "2026-12-01"
-  ],
+  "local_last_before": "2026-12-01",
+  "pending_dates": [],
   "last_success_at": "2026-12-02 00:00:05",
-  "result": "updated",
-  "data_end_date": "2026-12-01"
+  "expected_last_trade_day": "2026-12-02",
+  "data_end_date": "2026-12-01",
+  "result": "pre_close"
 }
