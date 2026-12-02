@@ -1,5 +1,5 @@
 {
-  "last_attempt_at": "2026-12-02 20:40:49",
+  "last_attempt_at": "2026-12-03 05:31:24",
   "strict_mode": true,
   "data_quality": "dual_source",
   "updated_dates": [],
@@ -8,8 +8,8 @@
   ],
   "calendar_source": "sina_quotes_service+tencent_kline",
   "calendar_errors": [],
-  "cutoff_ok": true,
-  "market_state": "closed",
+  "cutoff_ok": false,
+  "market_state": "holiday",
   "recent_trade_days": [
     "2026-11-17",
     "2026-11-18",
