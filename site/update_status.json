@@ -1,12 +1,14 @@
 {
-  "last_attempt_at": "2026-12-02 15:14:43",
+  "last_attempt_at": "2026-12-02 16:18:37",
   "strict_mode": true,
   "data_quality": "dual_source",
   "updated_dates": [],
-  "errors": [],
+  "errors": [
+    "RuntimeError: 510050 腾讯昨收 2.913 与新浪前收 2.965 不一致，疑似除权"
+  ],
   "calendar_source": "sina_quotes_service+tencent_kline",
   "calendar_errors": [],
-  "cutoff_ok": false,
+  "cutoff_ok": true,
   "market_state": "closed",
   "recent_trade_days": [
     "2026-11-17",
@@ -23,9 +25,9 @@
     "2026-12-02"
   ],
   "local_last_before": "2026-12-01",
-  "pending_dates": [],
+  "pending_dates": [
+    "2026-12-02"
+  ],
   "last_success_at": "2026-12-02 00:00:05",
-  "expected_last_trade_day": "2026-12-02",
-  "data_end_date": "2026-12-01",
-  "result": "pre_close"
+  "result": "failed"
 }
