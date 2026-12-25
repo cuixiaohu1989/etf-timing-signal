@@ -1,13 +1,15 @@
 {
-  "last_attempt_at": "2026-12-25 13:55:28",
+  "last_attempt_at": "2026-12-25 23:08:40",
   "strict_mode": true,
   "data_quality": "dual_source",
   "updated_dates": [],
-  "errors": [],
+  "errors": [
+    "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  ],
   "calendar_source": "sina_quotes_service+tencent_kline",
   "calendar_errors": [],
-  "cutoff_ok": false,
-  "market_state": "open",
+  "cutoff_ok": true,
+  "market_state": "closed",
   "recent_trade_days": [
     "2026-12-10",
     "2026-12-11",
@@ -23,9 +25,9 @@
     "2026-12-25"
   ],
   "local_last_before": "2026-12-24",
-  "pending_dates": [],
+  "pending_dates": [
+    "2026-12-25"
+  ],
   "last_success_at": "2026-12-25 04:14:40",
-  "expected_last_trade_day": "2026-12-25",
-  "data_end_date": "2026-12-24",
-  "result": "pre_close"
+  "result": "failed"
 }
