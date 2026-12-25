@@ -1,11 +1,11 @@
 {
-  "last_attempt_at": "2026-12-25 23:08:40",
+  "last_attempt_at": "2026-12-25 23:57:31",
   "strict_mode": true,
   "data_quality": "dual_source",
-  "updated_dates": [],
-  "errors": [
-    "JSONDecodeError: Expecting value: line 1 column 1 (char 0)"
+  "updated_dates": [
+    "2026-12-25"
   ],
+  "errors": [],
   "calendar_source": "sina_quotes_service+tencent_kline",
   "calendar_errors": [],
   "cutoff_ok": true,
@@ -28,6 +28,7 @@
   "pending_dates": [
     "2026-12-25"
   ],
-  "last_success_at": "2026-12-25 04:14:40",
-  "result": "failed"
+  "last_success_at": "2026-12-25 23:57:31",
+  "result": "updated",
+  "data_end_date": "2026-12-25"
 }
